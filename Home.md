@@ -1,6 +1,6 @@
 # [Laravel Official](https://laravel.com/)
  
-# [Laravel 日本語翻訳](http://laravel.jp/)
+# [Laravel 5.7 日本語翻訳](http://laravel.jp/)
 - 前章
     - リリースノート
     - アップグレードガイド
