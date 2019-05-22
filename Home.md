@@ -1,3 +1,100 @@
+# [Laravel - The PHP Framework For Web Artisans](https://laravel.com/)
+- 公式サイト
+ 
+# [Laravel - ウェブ職人のためのPHPフレームワーク](http://laravel.jp/)
+- 日本語翻訳サイト
+- 前章
+    - リリースノート
+    - アップグレードガイド
+    - 貢献ガイド
+    - APIドキュメント
+- 準備
+    - インストール
+    - 設定ディレクトリ構造
+    - Homestead
+    - Valet
+    - デプロイ
+- 構成の概念
+    - ライフサイクル
+    - サービスコンテナ
+    - サービスプロバイダ
+    - ファサード
+    - 契約
+- 基礎
+    - ルーティング
+    - ミドルウェア
+    - CSRF保護
+    - コントローラ
+    - リクエスト
+    - レスポンス
+    - ビュー
+    - URL生成
+    - セッション
+    - バリデーション
+    - エラー処理
+    - ログ
+- フロントエンド
+    - Bladeテンプレート
+    - 多言語化
+    - スカフォールド
+    - アセットコンパイル
+- セキュリティ
+    - 認証
+    - API認証
+    - 認可
+    - メール確認
+    - 暗号化
+    - ハッシュ
+    - パスワードリセット
+- より深く知る
+    - Artisanコンソール
+    - ブロードキャスト
+    - キャッシュ
+    - コレクション
+    - イベント
+    - ファイルストレージ
+    - ヘルパ
+    - メール
+    - 通知
+    - パッケージ開発
+    - キュー
+    - タスクスケジュール
+- データベース
+    - データベースの準備
+    - クエリビルダ
+    - ペジネーション
+    - マイグレーション
+    - シーディング
+    - Redis
+- Eloquent ORM
+    - Eloquentの準備
+    - リレーション
+    - コレクション
+    - ミューテタ
+    - APIリソース
+    - シリアライズ
+- テスト
+    - テストの準備
+    - HTTPテスト
+    - コンソールテスト
+    - ブラウザテスト
+    - データベース
+    - モック
+- 公式パッケージ
+    - Cashier
+    - Dusk
+    - Envoy
+    - Horizon
+    - Passport
+    - Scout
+    - Socialite
+    - Telescope
+- 言語 ファイル
+    - auth.php
+    - pagination.php
+    - passwords.php
+    - validation.php
+
 # Command
 - composer dump-autoload
 - docker exec -it laradock_workspace_1 /bin/bash
@@ -12,3 +109,21 @@
 - php artisan migrate:refresh
 - php artisan serve
 - open http://127.0.0.1:8080/
+
+# keywords
+- PHP
+    - Composer
+        - vendor
+- artisan
+    - 職人
+- routing
+- view
+    - blade
+- migration
+    - Schema
+- Eloquent (ORM)
+    - model
+- Forge
+- Permission
+- Homestead
+    - Vagrant box
