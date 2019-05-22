@@ -23,10 +23,13 @@
 - routing
 - view
     - blade
+        - テンプレートエンジン
 - migration
     - Schema
 - Eloquent (ORM)
     - model
+    - Factory
+        - テスト用データ
 - Forge
 - Permission
 - Homestead
@@ -127,3 +130,7 @@
         - pagination.php
         - passwords.php
         - validation.php
+
+# Reference
+- [Laravelアプリをherokuで動かすチュートリアル - Qiita](https://qiita.com/kamukiriri/items/73ff35fc7f9083ca68c1)
+- [【Laravel 5.7対応】掲示板を作成するチュートリアル | 実践的Web開発メソッド](https://blog.hiroyuki90.com/articles/laravel-bbs/)
