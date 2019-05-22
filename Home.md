@@ -1,0 +1,14 @@
+# Command
+- composer dump-autoload
+- docker exec -it laradock_workspace_1 /bin/bash
+- docker-compose up -d nginx postgres
+- laravel new
+- php artisan db:seed
+- php artisan make:controller
+- php artisan make:factory
+- php artisan make:migration
+- php artisan make:model
+- php artisan migrate
+- php artisan migrate:refresh
+- php artisan serve
+- open http://127.0.0.1:8080/
