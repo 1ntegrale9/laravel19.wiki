@@ -1,0 +1,2 @@
+- https://github.com/1ntegrale9/laravel19/tree/bbs
+- [【Laravel 5.7対応】掲示板を作成するチュートリアル | 実践的Web開発メソッド](https://blog.hiroyuki90.com/articles/laravel-bbs/)
