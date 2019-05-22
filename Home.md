@@ -1,8 +1,7 @@
-# [Laravel - The PHP Framework For Web Artisans](https://laravel.com/)
-- 公式サイト
+# [Laravel Official](https://laravel.com/)
  
-# [Laravel - ウェブ職人のためのPHPフレームワーク](http://laravel.jp/)
-- 日本語翻訳サイト
+# [Laravel 日本語翻訳](http://laravel.jp/)
+- 
 - 前章
     - リリースノート
     - アップグレードガイド
