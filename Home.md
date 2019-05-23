@@ -11,6 +11,7 @@
 - php artisan make:migration
 - php artisan make:model
 - php artisan migrate
+- php artisan migrate:fresh
 - php artisan migrate:refresh
 - php artisan route:clear
 - php artisan serve
