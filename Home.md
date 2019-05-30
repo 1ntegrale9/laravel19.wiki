@@ -15,6 +15,7 @@
 - php artisan migrate:refresh
 - php artisan route:clear
 - php artisan serve
+- psql -h postgres -U default
 - open http://127.0.0.1:8080/
 
 # keywords
