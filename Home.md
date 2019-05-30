@@ -2,6 +2,7 @@
 - composer dump-autoload
 - docker exec -it laradock_workspace_1 /bin/bash
 - docker-compose up -d nginx postgres
+- heroku pg:reset DATABASE
 - laravel new
 - php artisan cache:clear
 - php artisan config:clear
