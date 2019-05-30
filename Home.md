@@ -16,6 +16,7 @@
 - php artisan migrate:refresh
 - php artisan route:clear
 - php artisan serve
+- php artisan ide-helper:model
 - psql -h postgres -U default
 - open http://127.0.0.1:8080/
 
